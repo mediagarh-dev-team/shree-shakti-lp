@@ -1,0 +1,317 @@
+ @media (min-width: 992px) {
+   :root {
+     --header-h: 64px;
+   }
+
+   .stat:nth-child(2n)::after {
+     content: "";
+     position: absolute;
+     right: 0;
+     top: 12%;
+     height: 76%;
+     width: 1px;
+     background: rgba(255, 255, 255, .45);
+   }
+
+   .stat:last-child::after {
+     display: none;
+   }
+
+
+ }
+
+ @media (max-width: 991.98px) {
+   .gap-30 {
+     gap: 30px !important;
+   }
+
+   .site-footer,
+   .campus-cta-section,
+   .faq-section,
+   .why-section,
+   .cbse-section,
+   .admission-section,
+   .safety-section,
+   .vision-section,
+   .testi-section,
+   .vision-band__inner {
+     padding: 50px 14px;
+   }
+
+   .hero {
+     padding: 30px 14px 50px 14px;
+   }
+
+   .footer-map {
+     max-width: 100%;
+   }
+
+   .campus-cta-card,
+   .campus-cta-border {
+     border-radius: 24px;
+   }
+
+   .campus-cta-card {
+     padding: 30px;
+   }
+
+   .cta-contact-box {
+     max-width: 100%;
+   }
+
+   .why-section {
+     padding-top: 0 !important;
+   }
+
+   .why-media__img {
+     min-height: 0;
+     height: 280px;
+     border-radius: 0 0 24px 24px;
+   }
+
+   .why-content {
+     margin-top: 32px;
+     padding-left: 16px;
+   }
+
+   .why-info {
+     padding-right: 16px;
+   }
+
+   .safety-section .cbse-head {
+     margin-bottom: 24px;
+   }
+
+   .safety-bg {
+     opacity: .8;
+   }
+
+   .vision-section {
+     padding: 40px 0 56px;
+   }
+
+   .vision-title {
+     margin-bottom: 28px;
+     font-size: 28px;
+   }
+
+   .safety-list li {
+     padding: 14px 0;
+   }
+
+   .vision-band__inner {
+     padding-inline: 0;
+   }
+
+   .vision-quote br {
+     display: none;
+   }
+
+   .adm-title,
+   .adm-title+.btn {
+     text-align: center;
+   }
+
+   .col-lg-4:has(.adm-title) {
+     text-align: center;
+   }
+
+ }
+
+ /* Image goes on top of the list */
+ @media (max-width: 767.98px) {
+   .stats-wrap {
+     margin-top: -2.6rem;
+   }
+
+   .footer-tagline,
+   .cta-talk-title,
+   .cta-whatsapp,
+   .cta-telephone,
+   .adm-card__title,
+   .day-panel__text {
+     font-size: 18px;
+   }
+
+   .social-icon,
+   .social-icon img {
+     width: 30px;
+     height: 30px;
+   }
+
+   .footer-contact,
+   .adm-card__num {
+     font-size: 15px;
+     max-width: 100%
+   }
+
+   .stat {
+     padding: 10px
+   }
+
+   .stat-label {
+     font-size: 10px;
+   }
+
+   .safety-card {
+     padding: 14px;
+   }
+
+   .safety-card__img {
+     height: auto;
+     min-height: 0;
+     aspect-ratio: 16 / 10;
+   }
+
+   .safety-list {
+     height: auto;
+     padding: 4px 4px 6px;
+   }
+
+   .safety-list li,
+   .safety-list li:first-child,
+   .safety-list li:last-child {
+     flex: none;
+     padding: 14px 0;
+     font-size: 13.5px;
+   }
+
+   .safety-list li:last-child {
+     padding-bottom: 6px;
+   }
+
+   .why-card {
+     padding: 24px;
+     gap: 24px;
+   }
+
+   .why-card__num {
+     width: 40px;
+     height: 40px;
+     font-size: 20px;
+   }
+
+   .why-card__title,
+   .testi-card__name {
+     font-size: 20px;
+   }
+
+   .why-card__text,
+   .cta-subtext,
+   .cta-phones,
+   .cta-wa {
+     font-size: 15px;
+   }
+
+   .why-info__title,
+   .cbse-head__title,
+   .faq-heading,
+   .cta-heading,
+   .day-panel__time,
+   .vision-title {
+     font-size: 28px;
+   }
+
+   .testi-title {
+     font-size: 28px;
+     margin-bottom: 30px;
+   }
+
+   .testi-card {
+     bottom: -10px;
+     padding: 16px
+   }
+
+   .testi-quote {
+     font-size: 20px;
+     margin-bottom: 30px;
+   }
+
+   .cbse-head__text,
+   .stage-card__text,
+   .adm-card__text {
+     font-size: 14px;
+   }
+
+   .stage-card__body {
+     padding: 20px 30px;
+   }
+
+   .cbse-banner {
+     margin: 0;
+     padding: 14px;
+   }
+
+   .vision-quote {
+     font-size: 28px;
+   }
+
+   .vision-text {
+     font-size: 18px;
+   }
+ }
+
+ @media (max-width: 575.98px) {
+   .adm-cards {
+     grid-template-columns: 1fr;
+     gap: 14px;
+   }
+
+   .adm-card:nth-child(n) {
+     --dx: 0%;
+   }
+
+   .adm-card:nth-child(1) {
+     --dy: 440%;
+   }
+
+   .adm-card:nth-child(2) {
+     --dy: 330%;
+   }
+
+   .adm-card:nth-child(3) {
+     --dy: 220%;
+   }
+
+   .adm-card:nth-child(4) {
+     --dy: 110%;
+   }
+
+   .adm-folder {
+     width: 62%;
+     margin-top: -24px;
+   }
+
+   .day-panel {
+     min-height: 280px;
+   }
+
+   .day-panel__content {
+     max-width: 320px;
+   }
+
+   .faq-accordion .accordion-button {
+     font-size: 0.98rem;
+     padding: 1.1rem 0;
+   }
+
+   .faq-accordion .accordion-body {
+     font-size: 0.86rem;
+     padding-right: 1.5rem;
+   }
+
+   .why-media__img {
+     height: 300px;
+     border-radius: 0;
+   }
+
+   .why-info {
+     flex-direction: column;
+     align-items: flex-start;
+   }
+
+   .why-info .btn {
+     width: 100%;
+   }
+
+ }
