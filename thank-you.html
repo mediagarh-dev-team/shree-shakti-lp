@@ -1,488 +1,511 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="images/favicon.ico" />
-    <title>Thank You | Shree Shakti School of Innovation</title>
-    <meta name="robots" content="noindex, nofollow" />
 
-    <!-- Google Tag Manager -->
-    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MLWSJ4W4"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
-      }
-      gtag('js', new Date());
-    </script>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="images/favicon.ico" />
+  <title>Thank You | Shree Shakti School of Innovation</title>
+  <meta name="robots" content="noindex, nofollow" />
 
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap"
-      rel="stylesheet"
-    />
+  <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-0P6GVNGTPZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+  </script>
 
-    <!-- Bootstrap 5 + Icons -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Roboto:wght@300;400;500;700&display=swap"
+    rel="stylesheet" />
 
-    <style>
-      /* ── Tokens (match main LP) ───────────────────────────── */
+  <!-- Bootstrap 5 + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+
+  <style>
+    /* ── Tokens (match main LP) ───────────────────────────── */
+    :root {
+      --red: #e71f28;
+      --red-dark: #bd141c;
+      --navy: #1b1b3a;
+      --cream: #fbeedc;
+      --text: #333;
+      --brown: #5b3a29;
+      --font-head: 'Libre Baskerville', serif;
+      --font-body: 'Roboto', sans-serif;
+      --header-h: 70px;
+      --ease: cubic-bezier(0.77, 0, 0.18, 1);
+    }
+
+    @media (min-width: 992px) {
       :root {
-        --red: #e71f28;
-        --red-dark: #bd141c;
-        --navy: #1b1b3a;
-        --cream: #fbeedc;
-        --text: #333;
-        --brown: #5b3a29;
-        --font-head: 'Libre Baskerville', serif;
-        --font-body: 'Roboto', sans-serif;
-        --header-h: 70px;
-        --ease: cubic-bezier(0.77, 0, 0.18, 1);
+        --header-h: 90px;
       }
-      @media (min-width: 992px) {
-        :root {
-          --header-h: 90px;
-        }
-      }
+    }
 
-      /* ── Base ─────────────────────────────────────────────── */
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-        margin: 0;
-        padding: 0;
-      }
+    /* ── Base ─────────────────────────────────────────────── */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-      html {
-        scroll-behavior: smooth;
-      }
+    html {
+      scroll-behavior: smooth;
+    }
 
-      body {
-        font-family: var(--font-body);
-        color: var(--text);
-        background: #fff;
-        min-height: 100vh;
-        display: flex;
-        flex-direction: column;
-        -webkit-font-smoothing: antialiased;
-      }
+    body {
+      font-family: var(--font-body);
+      color: var(--text);
+      background: #fff;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
 
-      img {
-        max-width: 100%;
-        display: block;
-      }
+    img {
+      max-width: 100%;
+      display: block;
+    }
 
-      .container-main {
-        width: 100%;
-        max-width: 1352px;
-        margin-inline: auto;
-        padding-inline: 16px;
-      }
+    .container-main {
+      width: 100%;
+      max-width: 1352px;
+      margin-inline: auto;
+      padding-inline: 16px;
+    }
 
-      /* ── Header ───────────────────────────────────────────── */
-      .site-header {
-        height: var(--header-h);
-        background: #fff;
-        border-top: 3px solid #111;
-        box-shadow: 0 2px 14px rgba(0, 0, 0, 0.06);
-        display: flex;
-        align-items: center;
-      }
-      .header-inner {
-        height: 100%;
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-      }
+    /* ── Header ───────────────────────────────────────────── */
+    .site-header {
+      height: var(--header-h);
+      background: #fff;
+      border-top: 3px solid #111;
+      box-shadow: 0 2px 14px rgba(0, 0, 0, 0.06);
+      display: flex;
+      align-items: center;
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-logo {
+      height: 44px;
+      width: auto;
+    }
+
+    @media (min-width: 992px) {
       .brand-logo {
-        height: 44px;
-        width: auto;
+        height: 56px;
       }
-      @media (min-width: 992px) {
-        .brand-logo {
-          height: 56px;
-        }
+    }
+
+    .header-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      color: var(--text);
+      text-decoration: none;
+      white-space: nowrap;
+      transition: color 0.3s ease;
+    }
+
+    .header-phone i {
+      color: var(--red);
+      font-size: 1.05rem;
+    }
+
+    .header-phone:hover {
+      color: var(--red);
+    }
+
+    /* ── Main hero area ───────────────────────────────────── */
+    .ty-hero {
+      flex: 1;
+      background: var(--cream);
+      display: flex;
+      align-items: center;
+      padding: clamp(48px, 8vw, 100px) 0;
+    }
+
+    .ty-card {
+      background: #fff;
+      border-radius: 20px;
+      border-top: 5px solid var(--red);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+      padding: clamp(36px, 5vw, 64px) clamp(28px, 5vw, 72px);
+      max-width: 680px;
+      margin-inline: auto;
+      text-align: center;
+      animation: cardIn 0.65s var(--ease) both;
+    }
+
+    @keyframes cardIn {
+      from {
+        opacity: 0;
+        transform: translateY(28px);
       }
 
-      .header-phone {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        font-weight: 500;
-        font-size: 0.95rem;
-        color: var(--text);
-        text-decoration: none;
-        white-space: nowrap;
-        transition: color 0.3s ease;
+      to {
+        opacity: 1;
+        transform: none;
       }
-      .header-phone i {
-        color: var(--red);
-        font-size: 1.05rem;
-      }
-      .header-phone:hover {
-        color: var(--red);
+    }
+
+    /* tick circle */
+    .ty-tick {
+      width: clamp(72px, 10vw, 96px);
+      height: clamp(72px, 10vw, 96px);
+      background: var(--red);
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      margin-bottom: 28px;
+      box-shadow: 0 10px 30px rgba(231, 31, 40, 0.35);
+      animation: tickPop 0.5s 0.3s var(--ease) both;
+    }
+
+    @keyframes tickPop {
+      from {
+        transform: scale(0.4);
+        opacity: 0;
       }
 
-      /* ── Main hero area ───────────────────────────────────── */
-      .ty-hero {
-        flex: 1;
-        background: var(--cream);
-        display: flex;
-        align-items: center;
-        padding: clamp(48px, 8vw, 100px) 0;
+      to {
+        transform: scale(1);
+        opacity: 1;
       }
+    }
 
-      .ty-card {
-        background: #fff;
-        border-radius: 20px;
-        border-top: 5px solid var(--red);
-        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
-        padding: clamp(36px, 5vw, 64px) clamp(28px, 5vw, 72px);
-        max-width: 680px;
-        margin-inline: auto;
-        text-align: center;
-        animation: cardIn 0.65s var(--ease) both;
-      }
+    .ty-card h1 {
+      font-family: var(--font-head);
+      font-size: clamp(1.7rem, 1.1rem + 1.6vw, 2.6rem);
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
 
-      @keyframes cardIn {
-        from {
-          opacity: 0;
-          transform: translateY(28px);
-        }
-        to {
-          opacity: 1;
-          transform: none;
-        }
-      }
+    .ty-card h1 span {
+      color: var(--red);
+    }
 
-      /* tick circle */
-      .ty-tick {
-        width: clamp(72px, 10vw, 96px);
-        height: clamp(72px, 10vw, 96px);
-        background: var(--red);
-        border-radius: 50%;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        color: #fff;
-        font-size: clamp(2rem, 3.5vw, 2.8rem);
-        margin-bottom: 28px;
-        box-shadow: 0 10px 30px rgba(231, 31, 40, 0.35);
-        animation: tickPop 0.5s 0.3s var(--ease) both;
-      }
-      @keyframes tickPop {
-        from {
-          transform: scale(0.4);
-          opacity: 0;
-        }
-        to {
-          transform: scale(1);
-          opacity: 1;
-        }
-      }
+    .ty-card .ty-sub {
+      font-size: clamp(0.9rem, 0.85rem + 0.2vw, 1.05rem);
+      font-weight: 300;
+      color: #666;
+      line-height: 1.6;
+      margin-bottom: 32px;
+    }
 
-      .ty-card h1 {
-        font-family: var(--font-head);
-        font-size: clamp(1.7rem, 1.1rem + 1.6vw, 2.6rem);
-        font-weight: 700;
-        color: var(--navy);
-        line-height: 1.2;
-        margin-bottom: 12px;
-      }
-      .ty-card h1 span {
-        color: var(--red);
-      }
+    /* details box */
+    .ty-details {
+      background: #faf7f2;
+      border: 1px solid #ede8df;
+      border-radius: 12px;
+      padding: 24px 28px;
+      margin-bottom: 32px;
+      text-align: left;
+    }
 
-      .ty-card .ty-sub {
-        font-size: clamp(0.9rem, 0.85rem + 0.2vw, 1.05rem);
-        font-weight: 300;
-        color: #666;
-        line-height: 1.6;
-        margin-bottom: 32px;
-      }
+    .ty-details__label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--red);
+      margin-bottom: 16px;
+    }
 
-      /* details box */
-      .ty-details {
-        background: #faf7f2;
-        border: 1px solid #ede8df;
-        border-radius: 12px;
-        padding: 24px 28px;
-        margin-bottom: 32px;
-        text-align: left;
-      }
-      .ty-details__label {
-        font-size: 0.7rem;
-        font-weight: 700;
-        letter-spacing: 0.12em;
-        text-transform: uppercase;
-        color: var(--red);
-        margin-bottom: 16px;
-      }
-      .ty-row {
-        display: flex;
-        align-items: center;
-        gap: 14px;
-        padding: 10px 0;
-        border-bottom: 1px solid #ede8df;
-      }
-      .ty-row:last-child {
-        border-bottom: none;
-        padding-bottom: 0;
-      }
-      .ty-row:first-of-type {
-        padding-top: 0;
-      }
+    .ty-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 10px 0;
+      border-bottom: 1px solid #ede8df;
+    }
 
-      .ty-row__icon {
-        flex: 0 0 36px;
-        width: 36px;
-        height: 36px;
-        border-radius: 50%;
-        background: rgba(231, 31, 40, 0.08);
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        color: var(--red);
-        font-size: 1rem;
-      }
-      .ty-row__info {
-        min-width: 0;
-      }
-      .ty-row__key {
-        font-size: 0.72rem;
-        font-weight: 500;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        color: #999;
-        display: block;
-        margin-bottom: 1px;
-      }
-      .ty-row__val {
-        font-size: clamp(0.9rem, 0.85rem + 0.15vw, 1rem);
-        font-weight: 500;
-        color: var(--navy);
-        word-break: break-all;
-      }
+    .ty-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
 
-      /* what's next strip */
-      .ty-next {
-        background: linear-gradient(135deg, var(--navy) 0%, #2d2d5e 100%);
-        border-radius: 12px;
-        padding: 20px 24px;
-        display: flex;
-        align-items: flex-start;
-        gap: 14px;
-        text-align: left;
-        margin-bottom: 32px;
-      }
-      .ty-next__icon {
-        flex: 0 0 40px;
-        font-size: 1.4rem;
-        color: #f7c948;
-        margin-top: 2px;
-      }
-      .ty-next__text strong {
-        display: block;
-        font-size: 0.78rem;
-        font-weight: 700;
-        letter-spacing: 0.1em;
-        text-transform: uppercase;
-        color: rgba(255, 255, 255, 0.55);
-        margin-bottom: 4px;
-      }
-      .ty-next__text p {
-        margin: 0;
-        font-size: clamp(0.85rem, 0.8rem + 0.15vw, 0.95rem);
-        font-weight: 300;
-        color: rgba(255, 255, 255, 0.88);
-        line-height: 1.55;
-      }
+    .ty-row:first-of-type {
+      padding-top: 0;
+    }
 
-      /* back button */
-      .btn-back {
-        display: inline-flex;
-        align-items: center;
-        gap: 10px;
-        padding: 13px 32px;
-        background: var(--red);
-        color: #fff;
-        font-size: 0.85rem;
-        font-weight: 700;
-        letter-spacing: 0.08em;
-        text-transform: uppercase;
-        text-decoration: none;
-        border-radius: 50px;
-        transition:
-          background 0.3s ease,
-          transform 0.3s ease,
-          box-shadow 0.3s ease;
-      }
-      .btn-back:hover {
-        background: var(--red-dark);
-        color: #fff;
-        transform: translateY(-3px);
-        box-shadow: 0 12px 28px rgba(231, 31, 40, 0.4);
-      }
-      .btn-back i {
-        transition: transform 0.3s ease;
-      }
-      .btn-back:hover i {
-        transform: translateX(-4px);
-      }
+    .ty-row__icon {
+      flex: 0 0 36px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(231, 31, 40, 0.08);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--red);
+      font-size: 1rem;
+    }
 
-      /* fallback when no params */
-      .ty-fallback {
-        display: none;
-        font-size: 0.82rem;
-        color: #aaa;
-        margin-top: 10px;
-      }
+    .ty-row__info {
+      min-width: 0;
+    }
 
-      /* ── Footer ───────────────────────────────────────────── */
-      .site-footer {
-        background: var(--red);
-        color: #fff;
-        text-align: center;
-        padding: 22px 0;
-        font-size: clamp(0.75rem, 0.7rem + 0.2vw, 0.9rem);
-      }
-      .site-footer small {
-        display: block;
-        margin-top: 8px;
-        font-size: clamp(0.62rem, 0.6rem + 0.1vw, 0.72rem);
-        opacity: 0.92;
-      }
+    .ty-row__key {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #999;
+      display: block;
+      margin-bottom: 1px;
+    }
 
-      @media (prefers-reduced-motion: reduce) {
-        * {
-          animation-duration: 0.01ms !important;
-        }
-      }
-    </style>
-  </head>
+    .ty-row__val {
+      font-size: clamp(0.9rem, 0.85rem + 0.15vw, 1rem);
+      font-weight: 500;
+      color: var(--navy);
+      word-break: break-all;
+    }
 
-  <body>
-    <!-- Header -->
-    <header class="site-header">
-      <div class="container-main">
-        <div class="header-inner">
-          <a href="index.html" aria-label="Shree Shakti School of Innovation – go to home">
-            <img src="images/logo.png" alt="Shree Shakti School of Innovation" class="brand-logo" />
-          </a>
-          <a href="tel:+919879255999" class="header-phone">
-            <i class="bi bi-telephone"></i>
-            <span>+91 98792 55999</span>
-          </a>
+    /* what's next strip */
+    .ty-next {
+      background: linear-gradient(135deg, var(--navy) 0%, #2d2d5e 100%);
+      border-radius: 12px;
+      padding: 20px 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      text-align: left;
+      margin-bottom: 32px;
+    }
+
+    .ty-next__icon {
+      flex: 0 0 40px;
+      font-size: 1.4rem;
+      color: #f7c948;
+      margin-top: 2px;
+    }
+
+    .ty-next__text strong {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.55);
+      margin-bottom: 4px;
+    }
+
+    .ty-next__text p {
+      margin: 0;
+      font-size: clamp(0.85rem, 0.8rem + 0.15vw, 0.95rem);
+      font-weight: 300;
+      color: rgba(255, 255, 255, 0.88);
+      line-height: 1.55;
+    }
+
+    /* back button */
+    .btn-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 32px;
+      background: var(--red);
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 50px;
+      transition:
+        background 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+    }
+
+    .btn-back:hover {
+      background: var(--red-dark);
+      color: #fff;
+      transform: translateY(-3px);
+      box-shadow: 0 12px 28px rgba(231, 31, 40, 0.4);
+    }
+
+    .btn-back i {
+      transition: transform 0.3s ease;
+    }
+
+    .btn-back:hover i {
+      transform: translateX(-4px);
+    }
+
+    /* fallback when no params */
+    .ty-fallback {
+      display: none;
+      font-size: 0.82rem;
+      color: #aaa;
+      margin-top: 10px;
+    }
+
+    /* ── Footer ───────────────────────────────────────────── */
+    .site-footer {
+      background: var(--red);
+      color: #fff;
+      text-align: center;
+      padding: 22px 0;
+      font-size: clamp(0.75rem, 0.7rem + 0.2vw, 0.9rem);
+    }
+
+    .site-footer small {
+      display: block;
+      margin-top: 8px;
+      font-size: clamp(0.62rem, 0.6rem + 0.1vw, 0.72rem);
+      opacity: 0.92;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container-main">
+      <div class="header-inner">
+        <a href="index.html" aria-label="Shree Shakti School of Innovation – go to home">
+          <img src="images/logo.png" alt="Shree Shakti School of Innovation" class="brand-logo" />
+        </a>
+        <a href="tel:+919879255999" class="header-phone">
+          <i class="bi bi-telephone"></i>
+          <span>+91 98792 55999</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main -->
+  <main class="ty-hero">
+    <div class="container-main">
+      <div class="ty-card">
+        <!-- Tick -->
+        <div class="ty-tick" aria-hidden="true">
+          <i class="bi bi-check-lg"></i>
         </div>
-      </div>
-    </header>
 
-    <!-- Main -->
-    <main class="ty-hero">
-      <div class="container-main">
-        <div class="ty-card">
-          <!-- Tick -->
-          <div class="ty-tick" aria-hidden="true">
-            <i class="bi bi-check-lg"></i>
-          </div>
+        <h1>Thank You, <span id="ty-name">there</span>!</h1>
+        <p class="ty-sub">
+          Your admission enquiry has been received. Our admissions team will reach out to you within
+          <strong>24 hours</strong>.
+        </p>
 
-          <h1>Thank You, <span id="ty-name">there</span>!</h1>
-          <p class="ty-sub">
-            Your admission enquiry has been received. Our admissions team will reach out to you within
-            <strong>24 hours</strong>.
-          </p>
+        <!-- Submitted details -->
+        <div class="ty-details">
+          <p class="ty-details__label">Your Submitted Details</p>
 
-          <!-- Submitted details -->
-          <div class="ty-details">
-            <p class="ty-details__label">Your Submitted Details</p>
-
-            <div class="ty-row">
-              <span class="ty-row__icon"><i class="bi bi-person"></i></span>
-              <div class="ty-row__info">
-                <span class="ty-row__key">Name</span>
-                <span class="ty-row__val" id="ty-detail-name">—</span>
-              </div>
-            </div>
-
-            <div class="ty-row">
-              <span class="ty-row__icon"><i class="bi bi-envelope"></i></span>
-              <div class="ty-row__info">
-                <span class="ty-row__key">Email</span>
-                <span class="ty-row__val" id="ty-detail-email">—</span>
-              </div>
-            </div>
-
-            <div class="ty-row">
-              <span class="ty-row__icon"><i class="bi bi-phone"></i></span>
-              <div class="ty-row__info">
-                <span class="ty-row__key">Mobile</span>
-                <span class="ty-row__val" id="ty-detail-phone">—</span>
-              </div>
+          <div class="ty-row">
+            <span class="ty-row__icon"><i class="bi bi-person"></i></span>
+            <div class="ty-row__info">
+              <span class="ty-row__key">Name</span>
+              <span class="ty-row__val" id="ty-detail-name">—</span>
             </div>
           </div>
 
-          <!-- What's next -->
-          <div class="ty-next">
-            <div class="ty-next__icon"><i class="bi bi-lightning-charge-fill"></i></div>
-            <div class="ty-next__text">
-              <strong>What Happens Next</strong>
-              <p>
-                An admissions counsellor will call you on the number you provided to schedule a campus visit and walk
-                you through the 2027-28 admission process.
-              </p>
+          <div class="ty-row">
+            <span class="ty-row__icon"><i class="bi bi-envelope"></i></span>
+            <div class="ty-row__info">
+              <span class="ty-row__key">Email</span>
+              <span class="ty-row__val" id="ty-detail-email">—</span>
             </div>
           </div>
 
-          <!-- Back button -->
-          <a href="index.html" class="btn-back">
-            <i class="bi bi-arrow-left"></i>
-            <span>Back to Home</span>
-          </a>
-
-          <p class="ty-fallback" id="ty-fallback">
-            (If the page opened directly without filling a form, details won't be shown.)
-          </p>
+          <div class="ty-row">
+            <span class="ty-row__icon"><i class="bi bi-phone"></i></span>
+            <div class="ty-row__info">
+              <span class="ty-row__key">Mobile</span>
+              <span class="ty-row__val" id="ty-detail-phone">—</span>
+            </div>
+          </div>
         </div>
+
+        <!-- What's next -->
+        <div class="ty-next">
+          <div class="ty-next__icon"><i class="bi bi-lightning-charge-fill"></i></div>
+          <div class="ty-next__text">
+            <strong>What Happens Next</strong>
+            <p>
+              An admissions counsellor will call you on the number you provided to schedule a campus visit and walk
+              you through the 2027-28 admission process.
+            </p>
+          </div>
+        </div>
+
+        <!-- Back button -->
+        <a href="index.html" class="btn-back">
+          <i class="bi bi-arrow-left"></i>
+          <span>Back to Home</span>
+        </a>
+
+        <p class="ty-fallback" id="ty-fallback">
+          (If the page opened directly without filling a form, details won't be shown.)
+        </p>
       </div>
-    </main>
+    </div>
+  </main>
 
-    <!-- Footer -->
-    <footer class="site-footer">
-      <div class="container-main">
-        <p>© 2027 Shree Shakti Innovation School. All rights reserved.</p>
-        <small>Design and Developed By Mediagarh</small>
-      </div>
-    </footer>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container-main">
+      <p>© 2027 Shree Shakti Innovation School. All rights reserved.</p>
+      <small>Design and Developed By Mediagarh</small>
+    </div>
+  </footer>
 
-    <script>
-      (function () {
-        const params = new URLSearchParams(window.location.search);
-        const name = params.get('name') || '';
-        const email = params.get('email') || '';
-        const phone = params.get('phone') || '';
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      const name = params.get('name') || '';
+      const email = params.get('email') || '';
+      const phone = params.get('phone') || '';
 
-        const safe = (str) =>
-          str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      const safe = (str) =>
+        str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
-        if (name || email || phone) {
-          if (name) {
-            document.getElementById('ty-name').textContent = name;
-            document.getElementById('ty-detail-name').textContent = name;
-          }
-          if (email) document.getElementById('ty-detail-email').textContent = email;
-          if (phone) document.getElementById('ty-detail-phone').textContent = phone;
-        } else {
-          // No params: show fallback note, greeting stays generic
-          document.getElementById('ty-name').textContent = 'there';
-          document.getElementById('ty-fallback').style.display = 'block';
+      if (name || email || phone) {
+        if (name) {
+          document.getElementById('ty-name').textContent = name;
+          document.getElementById('ty-detail-name').textContent = name;
         }
-      })();
-    </script>
-  </body>
+        if (email) document.getElementById('ty-detail-email').textContent = email;
+        if (phone) document.getElementById('ty-detail-phone').textContent = phone;
+      } else {
+        // No params: show fallback note, greeting stays generic
+        document.getElementById('ty-name').textContent = 'there';
+        document.getElementById('ty-fallback').style.display = 'block';
+      }
+    })();
+  </script>
+</body>
+
 </html>
