@@ -28,7 +28,7 @@
     <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MLWSJ4W4"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
+        function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
     </script>
 </head>
@@ -103,14 +103,27 @@
                             </p>
 
                             <form id="admission-form" class="needs-validation" novalidate>
+                                <div id="form-error-alert" class="alert alert-danger d-none" role="alert"></div>
+
+                                <!-- Student's Full Name -->
                                 <div class="mb-3">
-                                    <label for="parentName"
-                                        class="form-label admission-label font-Literata">Name</label>
-                                    <input type="text" class="form-control admission-input" id="parentName" name="name"
-                                        autocomplete="name" required>
-                                    <div class="invalid-feedback">Please enter your name.</div>
+                                    <label for="studentName" class="form-label admission-label font-Literata">Student's
+                                        Name</label>
+                                    <input type="text" class="form-control admission-input" id="studentName"
+                                        name="student_name" autocomplete="name" required>
+                                    <div class="invalid-feedback">Please enter the student's name.</div>
                                 </div>
 
+                                <!-- Parent's Name -->
+                                <div class="mb-3">
+                                    <label for="parentName" class="form-label admission-label font-Literata">Parent's
+                                        Name</label>
+                                    <input type="text" class="form-control admission-input" id="parentName"
+                                        name="parent_name" required>
+                                    <div class="invalid-feedback">Please enter the parent's name.</div>
+                                </div>
+
+                                <!-- Mobile Number -->
                                 <div class="mb-3">
                                     <label for="parentMobile" class="form-label admission-label font-Literata">Mobile
                                         Number</label>
@@ -120,6 +133,7 @@
                                     <div class="invalid-feedback">Please enter a valid 10-digit mobile number.</div>
                                 </div>
 
+                                <!-- Email -->
                                 <div class="mb-3">
                                     <label for="parentEmail"
                                         class="form-label admission-label font-Literata">Email</label>
@@ -128,38 +142,42 @@
                                     <div class="invalid-feedback">Please enter a valid email address.</div>
                                 </div>
 
+                                <!-- Class -->
                                 <div class="mb-3">
                                     <label for="studentClass"
                                         class="form-label admission-label font-Literata">Class</label>
                                     <select class="form-select admission-select" id="studentClass" name="class"
                                         required>
-                                        <option value="" selected disabled></option>
-                                        <option value="Nursery">Nursery</option>
+                                        <option value="" selected disabled>Select Class</option>
+                                        <option value="Playgroup">Playgroup</option>
+                                        <option value="Nursary">Nursary</option>
                                         <option value="LKG">LKG</option>
-                                        <option value="UKG">UKG</option>
-                                        <option value="Class 1">Class 1</option>
-                                        <option value="Class 2">Class 2</option>
-                                        <option value="Class 3">Class 3</option>
-                                        <option value="Class 4">Class 4</option>
-                                        <option value="Class 5">Class 5</option>
-                                        <option value="Class 6">Class 6</option>
-                                        <option value="Class 7">Class 7</option>
-                                        <option value="Class 8">Class 8</option>
-                                        <option value="Class 9">Class 9</option>
-                                        <option value="Class 11">Class 11</option>
+                                        <option value="HKG">HKG</option>
+                                        <option value="I">I</option>
+                                        <option value="II">II</option>
+                                        <option value="III">III</option>
+                                        <option value="IV">IV</option>
+                                        <option value="v">v</option>
+                                        <option value="VI">VI</option>
+                                        <option value="VII">VII</option>
+                                        <option value="VIII">VIII</option>
+                                        <option value="IX">IX</option>
                                     </select>
                                     <div class="invalid-feedback">Please select a class.</div>
                                 </div>
 
-                                <button type="submit"
+                                <!-- Submit Button -->
+                                <button type="submit" id="submit-btn"
                                     class="btn btn-brand w-100 rounded-1 py-2 px-4 fw-semibold font-ui">
-                                    Request A Call Back <i class="bi bi-arrow-right ms-2"></i>
+                                    <span id="btn-text">Request A Call Back <i
+                                            class="bi bi-arrow-right ms-2"></i></span>
+                                    <span id="btn-spinner" class="spinner-border spinner-border-sm d-none" role="status"
+                                        aria-hidden="true"></span>
                                 </button>
 
                                 <p class="admission-card__note font-Literata mt-2 mb-0">
-                                    Your details stay with Shree Shakti School of Innovation . We don't share them, and
-                                    we won't
-                                    spam you.
+                                    Your details stay with Shree Shakti School of Innovation. We don't share them, and
+                                    we won't spam you.
                                 </p>
                             </form>
                         </div>
@@ -1144,11 +1162,144 @@
             </div>
         </div>
     </footer>
+
+    <!-- Sticky Header -->
+    <div class="floating-contact">
+        <a href="https://wa.me/919879255999?text=Hi%2C%20I%27m%20interested%20in%20Shree%20Shakti%20School%20of%20Innovation%27s%20day%20boarding%20program.%20Please%20connect%20me%20with%20a%20counsellor%20for%20fees%20%26%20admission%20details."
+            class="fc-btn fc-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"
+            title="Chat on WhatsApp" onclick="dataLayer.push({event:'whatsapp_click'});">
+            <i class="bi bi-whatsapp"></i>
+        </a>
+        <a href="tel:+919879255999" class="fc-btn fc-call" aria-label="Call us" title="Call us"
+            onclick="dataLayer.push({event:'call_click'});">
+            <i class="bi bi-telephone-fill"></i>
+        </a>
+    </div>
     <!-- ===================== SCRIPTS ===================== -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script src="./js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const form = document.querySelector('form#admission-form') || document.getElementById('admission-form');
+            const submitBtn = document.getElementById('submit-btn');
+            const btnText = document.getElementById('btn-text');
+            const btnSpinner = document.getElementById('btn-spinner');
+            const errorAlert = document.getElementById('form-error-alert');
+
+            const urlParams = new URLSearchParams(window.location.search);
+            const utmSource = urlParams.get('utm_source') || '';
+            const utmMedium = urlParams.get('utm_medium') || '';
+            const utmCampaign = urlParams.get('utm_campaign') || '';
+
+            form.addEventListener('submit', async function (event) {
+                event.preventDefault();
+                event.stopPropagation();
+
+                const currentForm = event.currentTarget;
+                currentForm.classList.add('was-validated');
+
+                if (typeof currentForm.checkValidity === 'function' && !currentForm.checkValidity()) {
+                    return;
+                }
+                const studentName = document.getElementById('studentName').value.trim();
+                const parentName = document.getElementById('parentName').value.trim();
+                const mobile = document.getElementById('parentMobile').value.trim();
+                const email = document.getElementById('parentEmail').value.trim();
+                const studentClass = document.getElementById('studentClass').value;
+
+                const nameParts = studentName.split(/\s+/);
+                const lastName = nameParts.length > 1 ? nameParts.slice(1).join(' ') : '';
+
+                const payload = {
+                    form_id: 101,
+                    first_name: studentName,
+                    last_name: "",
+                    email: email,
+                    phone: mobile,
+                    utm_source: urlParams.get("utm_source") || "",
+                    utm_medium: urlParams.get("utm_medium") || "",
+                    utm_campaign: urlParams.get("utm_campaign") || "",
+                    landing_url: window.location.href,
+                    referrer_url: document.referrer || '',
+                    custom_fields: {
+                        field_field_1796284567626_chext: {
+                            label: "Full Name",
+                            type: "text",
+                            value: studentName,
+                            map_to: "first_name"
+                        },
+                        field_field_1796284582108_y27un: {
+                            label: "Parent’s Name",
+                            type: "text",
+                            value: parentName,
+                            map_to: "parents_name"
+                        },
+                        field_field_1796284586792_1jedg: {
+                            label: "Email Address",
+                            type: "email",
+                            value: email,
+                            map_to: "email"
+                        },
+                        field_field_1796284590558_vfoi5: {
+                            label: "Phone Number",
+                            type: "phone",
+                            value: mobile,
+                            map_to: "phone_number"
+                        },
+                        field_field_1796284594058_5pb04: {
+                            label: "Class",
+                            type: "select",
+                            value: studentClass,
+                            map_to: "class"
+                        }
+                    }
+                };
+
+                submitBtn.disabled = true;
+                btnText.textContent = 'Submitting...';
+                btnSpinner.classList.remove('d-none');
+                errorAlert.classList.add('d-none');
+
+                try {
+                    const API_URL = 'https://crm.mediagarh.com/CRM/api/leads/create';
+                    const API_KEY = 'b62d20f5cd5e82d3ee1cfe7fc85cccbbe43db37e36830923557c912602afe023';
+
+                    const response = await fetch(API_URL, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Accept': 'application/json',
+                            'X-API-KEY': API_KEY
+                        },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (!response.ok) {
+                        throw new Error(`Server responded with status ${response.status}`);
+                    }
+
+                    const thankYouParams = new URLSearchParams({
+                        name: studentName,
+                        email: email,
+                        phone: mobile
+                    });
+                    currentForm.reset();
+                    currentForm.classList.remove('was-validated');
+                    window.location.href = `https://admissions.ssiambaji.com/thank-you?${thankYouParams.toString()}`;
+                } catch (error) {
+                    console.error('CRM Submission Error:', error);
+                    errorAlert.textContent = 'Something went wrong while submitting your request. Please try again.';
+                    errorAlert.classList.remove('d-none');
+
+                    submitBtn.disabled = false;
+                    btnText.innerHTML = 'Request A Call Back <i class="bi bi-arrow-right ms-2"></i>';
+                    btnSpinner.classList.add('d-none');
+                }
+            });
+        });
+    </script>
 </body>
 
 </html>

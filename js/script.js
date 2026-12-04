@@ -13,33 +13,38 @@
   });
 
   /* ---------------------------------------------------------
-     2. Form validation + submit
+     2. Phone field: digits only, max 10
+        (Submit is handled by the CRM script in index.html)
   --------------------------------------------------------- */
   document.querySelectorAll('.enquiry-form').forEach((form) => {
     const phone = form.querySelector('input[name="phone"]');
-    phone.addEventListener('input', () => {
-      phone.value = phone.value.replace(/\D/g, '').slice(0, 10);
-    });
-
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      form.classList.add('was-validated');
-      if (!form.checkValidity()) return;
-
-      const data = Object.fromEntries(new FormData(form).entries());
-
-      // TODO: yahan apna backend / API / email service connect karein
-      // fetch('/api/enquiry', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(data) });
-      console.log('Enquiry data:', data);
-
-      const params = new URLSearchParams({
-        name: data.parent_name,
-        email: data.email,
-        phone: data.phone
+    if (phone) {
+      phone.addEventListener('input', () => {
+        phone.value = phone.value.replace(/\D/g, '').slice(0, 10);
       });
-      window.location.href = 'thank-you.html?' + params.toString();
-    });
+    }
   });
+
+  /* ---------------------------------------------------------
+     2b. Floating WhatsApp + Call buttons
+         - hide while desktop side form is open
+         - hide while mobile form section is on screen
+  --------------------------------------------------------- */
+  const fab = document.querySelector('.floating-contact');
+  const mobileForm = document.getElementById('enquiryMobile');
+  let panelOpen = false;
+  let mobileInView = false;
+
+  const updateFab = () => {
+    if (fab) fab.classList.toggle('fc-hidden', panelOpen || mobileInView);
+  };
+
+  if (fab && mobileForm && 'IntersectionObserver' in window) {
+    new IntersectionObserver((entries) => {
+      mobileInView = entries[0].isIntersecting && getComputedStyle(mobileForm).display !== 'none';
+      updateFab();
+    }, { threshold: 0.1 }).observe(mobileForm);
+  }
 
   /* ---------------------------------------------------------
      3. Side enquiry panel (desktop)
@@ -60,6 +65,9 @@
     toggle.setAttribute('aria-expanded', String(open));
     if (open) box.removeAttribute('inert');
     else box.setAttribute('inert', '');
+
+    panelOpen = open;   // floating buttons follow the panel
+    updateFab();
   };
 
   let wasInHero = inHero();
@@ -160,10 +168,11 @@
   } else {
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
+
   /* ---------------------------------------------------------
-    7. "Why parents choose SSI" Swiper
-       infinite loop + autoplay + draggable + custom arrows/dots
- --------------------------------------------------------- */
+     7. "Why parents choose SSI" Swiper
+        infinite loop + autoplay + draggable + custom arrows/dots
+  --------------------------------------------------------- */
   const whyEl = document.querySelector('.why-swiper');
   if (whyEl && window.Swiper) {
     new Swiper(whyEl, {
@@ -195,6 +204,10 @@
       }
     });
   }
+
+  /* ---------------------------------------------------------
+     8. Life at SSI – vertical marquee
+  --------------------------------------------------------- */
   const tracks = document.querySelectorAll('.marquee-track');
   if (tracks.length) {
     tracks.forEach((track) => {
@@ -223,6 +236,9 @@
     });
   }
 
+  /* ---------------------------------------------------------
+     9. Testimonials Swiper + video logic
+  --------------------------------------------------------- */
   const testiEl = document.querySelector('.testi-swiper');
   if (testiEl && window.Swiper) {
     // loop needs enough slides to fill very wide screens: repeat the set up to 12
@@ -257,29 +273,16 @@
       }
     });
 
-    /* ----------------------------------------------------------------
-       Testimonial video logic:
-       - No autoplay; videos start only on play-button click
-       - Only one video plays at a time; starting a new one pauses others
-       - While any video is playing the slider is completely locked
-       - Video plays with sound; no browser controls shown
-       - On end: overlay restores, poster resets, slider unlocks
-       - Works identically on mobile (touch) and desktop
-    ---------------------------------------------------------------- */
     const isTestiVideo = (el) => el && el.classList && el.classList.contains('testi-video');
     const allVideos = () => [...testiEl.querySelectorAll('.testi-video')];
     const anyPlaying = () => allVideos().some((v) => !v.paused && !v.ended);
 
-    // Keep testi videos silent + without controls at rest
     allVideos().forEach((v) => {
-      v.muted = false;   // sound on when played
+      v.muted = false;     // sound on when played
       v.controls = false;  // never show native controls
-      v.preload = 'none'; // only load when user asks
+      v.preload = 'none';  // only load when user asks
     });
 
-    // Click anywhere on a card:
-    //   - if already playing  → pause (toggle off)
-    //   - if play-btn clicked → pause others + play this one
     testiEl.addEventListener('click', (e) => {
       const card = e.target.closest('.testi-card');
       if (!card) return;
@@ -314,23 +317,17 @@
       if (p && p.catch) p.catch(() => { });
     });
 
-    // play event (capture phase - doesn't bubble)
     testiEl.addEventListener('play', (e) => {
       const video = e.target;
       if (!isTestiVideo(video)) return;
 
       const card = video.closest('.testi-card');
       card.classList.add('is-playing');
-
-      // Lock the entire swiper: disable touch + autoplay
       testiSwiper.allowTouchMove = false;
       testiSwiper.autoplay.stop();
-
-      // Add swiper-no-swiping so drag doesn't seek the video by accident
       card.classList.add('swiper-no-swiping');
     }, true);
 
-    // pause event - only unlock if nothing else is still playing
     testiEl.addEventListener('pause', (e) => {
       const video = e.target;
       if (!isTestiVideo(video) || video.ended) return;
@@ -345,7 +342,6 @@
       }
     }, true);
 
-    // ended event - full reset
     testiEl.addEventListener('ended', (e) => {
       const video = e.target;
       if (!isTestiVideo(video)) return;
